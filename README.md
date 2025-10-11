@@ -25,11 +25,6 @@
 
 ## 👨‍💻 About Me: My Journey & Expertise
 
-<br />
-<br />
-
-
-
 
 ### My Journey
 
