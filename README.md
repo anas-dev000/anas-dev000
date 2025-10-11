@@ -19,8 +19,6 @@
 
 ## 👨‍💻 About Me: My Journey & Expertise
 
-Drawing directly from `aboutData.js`, here's a deeper dive into my background, milestones, and daily expertise. This section uses `Card` components for structured storytelling, paired with `CoreValuesCard` to highlight my principles.
-
 ### My Journey
 
 I began my journey as a computer science student passionate about solving real-world problems. Through projects like **Akhtarly – Hardware Recommendation System** (my graduation project) and the **ITI MERN Stack scholarship**, I gained hands-on experience with backend engineering, database design, and modern JavaScript practices. Along the way, I built diverse projects—from responsive frontend with React and Angular to scalable APIs with Node.js and MongoDB. Today, I'm a **Full Stack MERN developer**, focused on writing clean, secure, and maintainable code that delivers real impact.
@@ -36,8 +34,6 @@ These experiences have equipped me to tackle challenges like real-time order pro
 
 ### What I Do
 
-As outlined in `aboutData.js`, my core services focus on end-to-end delivery:
-
 - Build secure & scalable APIs with **Node.js, Express, and MongoDB/PostgreSQL**—e.g., implementing JWT auth and pagination in Akhtarly.
 - Develop responsive UIs with **React & Angular**, supporting RTL and accessibility—seen in the Autism Platform's Framer Motion animations.
 - Design and optimize databases for performance and scalability—using aggregation pipelines in MongoDB for e-commerce queries.
@@ -47,8 +43,6 @@ As outlined in `aboutData.js`, my core services focus on end-to-end delivery:
 In practice, this means turning client briefs into deployable products: For instance, in the Hotel Management API, I integrated Stripe for payments and Cron for automated cleanups, ensuring 99% uptime in testing.
 
 ### Core Values
-
-Rendered via `CoreValuesCard.js` with `CoreValueItem` bullets, my guiding principles are:
 
 - **Clean, Maintainable Code** (#A78BFA dot): Prioritizing ESLint/Prettier and modular components, as in this portfolio's shared folder.
 - **Continuous Learning** (#60A5FA dot): Regularly upskilling via ITI and personal projects, like adding WebSockets to backends.
@@ -61,7 +55,6 @@ I'm based in Egypt (+20 phone code), available for freelance or full-time opport
 
 ## 🛠️ Technical Skills
 
-From `skillsData.js`, my skillset is organized into 7 categories, each rendered as a `FlexibleCard` in SkillsSection.js. I've expanded this into a detailed table for scannability, including real-world applications from my projects. Proficiency levels are self-assessed based on project depth and testing coverage.
 
 | Category                  | Key Skills & Tools                                                                                                                                                                                                                                                                             | Proficiency Level | Real-World Application                                                                                                        |
 | ------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------------- | ----------------------------------------------------------------------------------------------------------------------------- |
@@ -76,8 +69,6 @@ From `skillsData.js`, my skillset is organized into 7 categories, each rendered 
 These skills are not theoretical—e.g., I've profiled MongoDB queries in Akhtarly to reduce load times by 40%, and used Framer Motion here for 60fps animations. Total skills listed: 50+, with a focus on MERN ecosystem.
 
 ## 📁 Projects Showcase
-
-Powered by `projectsData.js` (array of 7 objects), the ProjectsSection uses `FlexibleCard` for rendering, with filtering via React state. Each card includes icons (e.g., FaReact), images, descriptions, and buttons. Below, I've detailed all projects with tech breakdowns, challenges overcome, and outcomes—drawing from actual data.
 
 ### Frontend Projects
 
@@ -158,7 +149,6 @@ Powered by `projectsData.js` (array of 7 objects), the ProjectsSection uses `Fle
 
 ## 📞 Contact Me
 
-From `ContactSection.js`:
 
 - **Email**: [anas.dev000@gmail.com](mailto:anas.dev000@gmail.com) – `ContactCard` with FaEnvelope, blue-purple gradient.
 - **WhatsApp**: [+201050850441](https://wa.me/201050850441) – Green-teal gradient.
