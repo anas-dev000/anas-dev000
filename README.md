@@ -85,7 +85,6 @@ These skills are not theoretical—e.g., I've profiled MongoDB queries in Akhtar
    - **Description**: Responsive Arabic-language web platform created to raise awareness and provide resources for individuals with autism. Developed using React, Vite, and Framer Motion, it features a clean RTL layout, smooth animations, and accessible design principles to ensure an inclusive user experience. The app was structured with reusable modular components and is prepared for future backend API integration, making it both scalable and maintainable.
    - **Tech Stack**: React, Vite, Framer Motion, RTL (arabic_reshaper/bidi influences), Cloudinary Images
    - **Challenges & Outcomes**: Handled RTL text flow for Arabic content; Achieved 100% mobile responsiveness. Deployed on Vercel for global access.
-   - **Image**: ![Autism Awareness Project](https://res.cloudinary.com/dbgthgcgh/image/upload/v1758024921/Edrak_mn5hvv.jpg)
    - **Demo/Repo**: [Live Site](https://autism-blog.vercel.app/)
    - **Category**: Frontend | **Icon**: FaReact
 
@@ -95,7 +94,6 @@ These skills are not theoretical—e.g., I've profiled MongoDB queries in Akhtar
    - **Description**: Modern movie browsing website developed with Angular 20, built as a practice project to enhance my skills in building scalable front-end applications. It integrates with the TMDb API to fetch and display real-time movie data, supporting features like search, dark mode toggling, internationalization (i18n), and persistent watchlists via LocalStorage. The architecture emphasizes Angular best practices, including lazy-loaded modules, reactive forms, and SEO-optimized routing for improved discoverability.
    - **Tech Stack**: Angular 20, TMDb API, RxJS, LocalStorage, i18n
    - **Challenges & Outcomes**: Managed API rate limits with caching; Improved load times by 30% via lazy loading. Great for honing Angular CLI skills.
-   - **Image**: ![Movie Cinema](https://res.cloudinary.com/dbgthgcgh/image/upload/v1758024924/moveis_gx3fzs.jpg)
    - **Demo/Repo**: [Live Site](https://movie-angular-app.vercel.app)
    - **Category**: Frontend
 
@@ -104,7 +102,6 @@ These skills are not theoretical—e.g., I've profiled MongoDB queries in Akhtar
    - **Description**: Responsive Arabic educational site built purely with HTML/CSS/JS, focusing on interactive storytelling about prophets' journeys. Includes dynamic cards, a family tree visualization, modals for details, and smooth scrolling—demonstrating vanilla JS for DOM manipulation without frameworks. Emphasized accessibility with semantic elements and keyboard navigation.
    - **Tech Stack**: HTML5, CSS3, Vanilla JavaScript, Netlify Deployment
    - **Challenges & Outcomes**: Implemented custom modals without libraries; Ensured cross-browser compatibility for IE11 fallback.
-   - **Image**: ![Prophets Journey Website](https://res.cloudinary.com/dbgthgcgh/image/upload/v1758024921/masera_fjhydd.jpg)
    - **Demo/Repo**: [Live Site](https://silly-halva-53f3d5.netlify.app/)
    - **Category**: Frontend
 
@@ -143,7 +140,6 @@ These skills are not theoretical—e.g., I've profiled MongoDB queries in Akhtar
    - **Description**: A feature-rich desktop cashier system tailored for restaurants, leveraging CustomTkinter for a sleek, modern interface with comprehensive Arabic language support. Incorporates role-based access control for cashiers and administrators, backed by an SQLite database managing dynamic orders, products, categories, and user shifts. Supports real-time order processing, customer profiling, shift tracking, and reliable cross-environment database connectivity. Special emphasis on seamless Arabic text rendering using arabic_reshaper and bidi algorithms, ensuring a fluid right-to-left user experience in production settings.
    - **Tech Stack**: CustomTkinter, SQLite, Arabic Reshaper, Bidi Algorithm
    - **Challenges & Outcomes**: Synced shifts across users without conflicts; Praised by client for intuitive UI, reducing training time by 40%.
-   - **Image**: ![Restaurant POS System](https://res.cloudinary.com/dbgthgcgh/image/upload/v1758024804/SystemPOS_pi0m5i.jpg)
    - **Showcase**: [LinkedIn Post](https://www.linkedin.com/posts/anas-elgebaly000_%D8%AC%D8%A7%D9%84%D9%8A-%D8%B7%D9%84%D8%A8-%D9%85%D9%86-%D8%B5%D8%AF%D9%8A%D9%82-%D8%A5%D9%86%D9%8A-%D8%A3%D8%B9%D9%85%D9%84-%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D8%AC-%D9%83%D8%A7%D8%B4%D9%8A%D8%B1-%D9%84%D9%85%D8%B7%D8%B9%D9%85-activity-7331315296965640194-ES26)
    - **Category**: Desktop | **Icon**: FaDesktop
 
