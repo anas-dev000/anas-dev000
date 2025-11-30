@@ -2,8 +2,10 @@
 <h3 align="center">Full Stack Developer (MEARN) | Passionate about Scalable Apps</h3>
 
 
-* **Live Demo**: [my-portfolio-chi-three-14.vercel.app](https://my-portfolio-chi-three-14.vercel.app/) – Hover border-pink. 🚀
+* **Live Demo**: [https://anas-elgebaly.vercel.app](https://anas-elgebaly.vercel.app/) – Hover border-pink. 🚀
   Let's collaborate—your next project awaits!
+
+*  **CV**: [https://drive.google.com/file/d/1J1pY6NsHqxyEPrG622je3rF8b7dep8TC/view?usp=sharing](https://drive.google.com/file/d/1J1pY6NsHqxyEPrG622je3rF8b7dep8TC/view?usp=sharing)
 <br />
 
 <p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=anas-dev000&show_icons=true&locale=en&layout=compact" alt="anas-dev000" /></p>
